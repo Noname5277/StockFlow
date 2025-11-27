@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Theme Colors -->
+    <color name="background_dark">#1E1E1E</color>
+    <color name="background_dark_card">#2D2D2D</color>
+    <color name="background_dark_surface">#252525</color>
+
+    <!-- Primary Colors -->
+    <color name="primary_blue">#2196F3</color>
+    <color name="primary_dark_blue">#1976D2</color>
+    <color name="primary_light_blue">#64B5F6</color>
+
+    <!-- Secondary Colors -->
+    <color name="secondary_green">#4CAF50</color>
+    <color name="secondary_dark_green">#388E3C</color>
+    <color name="secondary_light_green">#81C784</color>
+
+    <!-- Text Colors for Dark Theme -->
+    <color name="text_primary_dark">#FFFFFF</color>
+    <color name="text_secondary_dark">#B0B0B0</color>
+    <color name="text_hint_dark">#666666</color>
+
+    <!-- Border Colors for Dark Theme -->
+    <color name="border_dark">#404040</color>
+    <color name="border_light_dark">#333333</color>
+
+    <!-- Status Colors -->
+    <color name="status_success">#4CAF50</color>
+    <color name="status_warning">#FF9800</color>
+    <color name="status_error">#F44336</color>
+    <color name="status_info">#2196F3</color>
+
+    <!-- Selection Colors -->
+    <color name="selected_item_color">#37474F</color>
+    <color name="default_item_color">#2D2D2D</color>
+    <color name="missing_product_color">#4A2F2F</color>
+    <color name="count_mismatch_color">#4A3F2F</color>
+
+    <!-- Reserve Button Colors -->
+    <color name="reserve_button_highlight">#FF5722</color>
+    <color name="reserve_button_text_highlight">#FFFFFF</color>
+
+    <!-- Legacy colors (keep for compatibility) -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="delete_red">#FF5252</color>
+</resources>

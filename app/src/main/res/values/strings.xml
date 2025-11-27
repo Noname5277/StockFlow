@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">StockFlow</string>
+    <string name="search_hint">Search products...</string>
+    <string name="search">Search</string>
+    <string name="filter">Filter</string>
+    <string name="return_text">Return</string>
+    <string name="take_inventory">Take Inventory</string>
+    <string name="upload">Upload</string>
+    <string name="reserve">RESERVE</string>
+
+    <!-- New strings for inventory -->
+    <string name="inventory_edit_title">Inventory Count</string>
+    <string name="inventory_reports_title">Inventory Reports</string>
+    <string name="save_inventory">SAVE INVENTORY</string>
+    <string name="remove_product">Remove</string>
+    <string name="system_quantity">System Qty</string>
+    <string name="actual_quantity">Actual Qty</string>
+    <string name="no_reports_message">No inventory reports available</string>
+    <string name="close_details">CLOSE DETAILS</string>
+
+    <!-- Добавляем строку для цены в рублях -->
+    <string name="price_rubles">Цена (₽)</string>
+    <string name="price_hint_rubles">Введите цену в рублях</string>
+</resources>

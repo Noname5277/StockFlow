@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="@color/background_dark"
+    android:gravity="center">
+
+    <!-- Header -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="StockFlow"
+        android:textSize="28sp"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:layout_marginBottom="48dp"
+        android:padding="16dp" />
+
+    <!-- Buttons Container -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Приёмка -->
+        <Button
+            android:id="@+id/btnAcceptance"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Приёмка"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary_dark"
+            android:background="@drawable/button_primary_dark"
+            android:layout_marginBottom="16dp"
+            android:padding="8dp" />
+
+        <!-- Склад -->
+        <Button
+            android:id="@+id/btnInventory"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Склад"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary_dark"
+            android:background="@drawable/button_primary_dark"
+            android:layout_marginBottom="16dp"
+            android:padding="8dp" />
+
+        <!-- Резервация -->
+        <Button
+            android:id="@+id/btnReservation"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Резервация"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary_dark"
+            android:background="@drawable/button_primary_dark"
+            android:layout_marginBottom="16dp"
+            android:padding="8dp" />
+
+        <!-- Отгрузка -->
+        <Button
+            android:id="@+id/btnShipping"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Отгрузка"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary_dark"
+            android:background="@drawable/button_primary_dark"
+            android:layout_marginBottom="16dp"
+            android:padding="8dp" />
+
+        <!-- Отчёты -->
+        <Button
+            android:id="@+id/btnReports"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:text="Отчёты инвентаризации"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"
+            android:background="@drawable/button_outline_dark"
+            android:padding="8dp" />
+
+    </LinearLayout>
+
+</LinearLayout>
